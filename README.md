@@ -1,6 +1,6 @@
 # it-helpdesk-lab
 A small office network built in VirtualBox to practise common IT HelpDesk tasks: user administration, troubleshooting and ticket documentation.
- 
+(Ongoing) 
 ## Environment
  
 | VM | OS | RAM | CPU | Role |
