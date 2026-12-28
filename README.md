@@ -5,7 +5,7 @@ A small office network built in VirtualBox to practise common IT HelpDesk tasks:
  
 | VM | OS | RAM | CPU | Role |
 |---|---|---|---|---|
-| WIN-Server | Windows Server 2022 (evaluation) | 4 GB | 2 | AD DS, DNS, DHCP, file and print server |
+| WIN-Server | Windows Server 2022 (evaluation) | 4 GB | 1 | AD DS, DNS, DHCP, file and print server |
 | VMWin11 | Windows 11 Enterprise (evaluation) | 4 GB | 2 | Domain-joined user PC |
  
 Host machine: 12 GB RAM.
