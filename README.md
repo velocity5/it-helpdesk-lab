@@ -1,6 +1,5 @@
 # it-helpdesk-lab
-A small office network built in VirtualBox to practise common IT HelpDesk tasks: user administration, troubleshooting and ticket documentation.
-(Ongoing) 
+A small office network built in VirtualBox to practise common IT HelpDesk tasks: user administration, troubleshooting and ticket documentation. 
 ## Environment
  
 | VM | OS | RAM | CPU | Role |
@@ -19,19 +18,19 @@ Internet
    |
  WINServer  10.0.2.15  (lab.local)
    |
- (Internal Network: ??)
+ (Internal Network: 10.0.2.0/24)
    |
- VMWin11  (IP from DHCP)
+ VMWin11  (10.0.2.16)
 ```
  
 ## What I configured
  
 - [x] Active Directory domain `lab.local`
-- [ ] DNS and DHCP
-- [ ] OUs for HR, Sales and IT, with test users and security groups
-- [ ] Department shared folders with NTFS and share permissions
-- [ ] Group Policy: mapped drive, password and lockout policy
-- [ ] Simulated shared printer (no physical hardware)
+- [x] DNS and DHCP
+- [x] OUs for HR, Sales and IT, with test users and security groups
+- [x] Department shared folders and share permissions using GPO
+- [x] Group Policy: mapped drive, password and lockout policy
+- [x] Simulated shared printer (no physical hardware)
  
 ## Support tickets
  
