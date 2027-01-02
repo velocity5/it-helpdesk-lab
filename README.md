@@ -40,8 +40,9 @@ Internet
 | 2 | No network (wrong DNS) | Done | [View](tickets/02-dns.md) |
 | 3 | Access denied on shared folder | To do | [View](tickets/03-share-access.md) |
 | 4 | Mapped drive missing | To do | [View](tickets/04-mapped-drive.md) |
-| 5 | Printer not working | To do | [View](tickets/05-printer.md) |
-| 6 | Employee onboarding and offboarding | To do | [View](tickets/06-onboarding.md) |
+| 5 | Printer not working (Stopped-print-spooler) | Done | [View](tickets/05-printer.md) |
+| 6 | Printer not working (Access denied) | Done | [View](tickets/06-printer.md) |
+| 7 | Employee onboarding and offboarding | To do | [View](tickets/07-onboarding.md) |
  
 ## Skills practiced
  
