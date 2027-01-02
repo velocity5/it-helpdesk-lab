@@ -36,8 +36,8 @@ Internet
  
 | # | Issue | Status | Write-up |
 |---|---|---|---|
-| 1 | Forgotten password / locked account | To do | [View](tickets/01-account-lockout.md) |
-| 2 | No network (wrong DNS) | To do | [View](tickets/02-dns.md) |
+| 1 | Forgotten password / locked account | Done | [View](tickets/01-account-lockout.md) |
+| 2 | No network (wrong DNS) | Done | [View](tickets/02-dns.md) |
 | 3 | Access denied on shared folder | To do | [View](tickets/03-share-access.md) |
 | 4 | Mapped drive missing | To do | [View](tickets/04-mapped-drive.md) |
 | 5 | Printer not working | To do | [View](tickets/05-printer.md) |
