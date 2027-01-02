@@ -43,7 +43,7 @@ Internet
 | 5 | Printer not working (Stopped-print-spooler) | Done | [View](tickets/05-printer.md) |
 | 6 | Printer not working (Access denied) | Done | [View](tickets/06-printer.md) |
 | 7 | Employee onboarding | Done | [View](tickets/07-onboarding.md) |
-| 8 | Employee offboarding | To Do | [View](tickets/08-offboarding.md) |
+| 8 | Employee offboarding | Done | [View](tickets/08-offboarding.md) |
  
 ## Skills practiced
  
