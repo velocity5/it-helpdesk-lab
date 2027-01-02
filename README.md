@@ -42,8 +42,8 @@ Internet
 | 4 | Mapped drive missing | To do | [View](tickets/04-mapped-drive.md) |
 | 5 | Printer not working (Stopped-print-spooler) | Done | [View](tickets/05-printer.md) |
 | 6 | Printer not working (Access denied) | Done | [View](tickets/06-printer.md) |
-| 7 | Employee onboarding | Done | [View](tickets/07-new-employee(onboarding).md) |
-| 8 | Employee offboarding | Done | [View](tickets/08-new-employee(offboarding).md) |
+| 7 | Employee onboarding | Done | [View](tickets/07-onboarding.md) |
+| 8 | Employee offboarding | Done | [View](tickets/08-offboarding.md) |
  
 ## Skills practiced
  
