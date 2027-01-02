@@ -11,7 +11,7 @@
 
 ## Reported problem
 
-New user does not work in the company anymore
+New user did not work in the company anymore
 
 ## Questions I asked
 
@@ -21,7 +21,7 @@ New user does not work in the company anymore
 
 | Step | Command or tool | Result |
 |---|---|---|
-| 1 | Check username and department on the Server | Move user account to the OU called: Disabled Users |
+| 1 | Check username and department on the Server | Change password and disable the account. </p> Move the account to the OU called: Disabled Users |
 
 ## Root cause
 
@@ -41,5 +41,5 @@ Does not apply
 
 ## Screenshots
 
-![Disabled](../screenshots/08-disabled-user)
-![Login](../screenshots/08-disabled-user-attempt-login)
+![Disabled](../screenshots/08-disabled-user.png)
+![Login](../screenshots/08-disabled-user-attempt-login.png)
