@@ -47,4 +47,4 @@ Request user to save password in a note.
  
 ![Error](../screenshots/01-error.png)
 ![Diagnosis](../screenshots/01-diagnosis.png)
-![Fixed](../screenshots/01-fixed.png)
+![Fixed](../screenshots/01-solved.png)
