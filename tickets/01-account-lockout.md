@@ -33,11 +33,11 @@ User has entered wrong password 4 times and was locked out.
  
 1. Remembered password => Unlock + Tell user to reuse old password
 
-2. Not remember password => Unlock + Tick User must change password + Change password 
+2. Not remembered password => Unlock + Change password + Tick checkbox "User must change password at next logon"
 
 ## Verification
  
-	Check the message line beside the checkbox "Unlock account". If it disappeared, the user can login to their account normally.
+Check the message line beside the checkbox "Unlock account". If it disappeared, the user can login to their account normally.
  
 ## Prevention
  
@@ -45,5 +45,5 @@ Request user to save password in a note.
  
 ## Screenshots
  
-![Error](../screenshots/00-error.png)
-![Fixed](../screenshots/00-fixed.png)
+![Error](../screenshots/01-error.png)
+![Fixed](../screenshots/01-fixed.png)
