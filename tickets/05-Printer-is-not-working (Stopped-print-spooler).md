@@ -5,7 +5,7 @@
 | Date | 2027-01-02 |
 | User | vanhoangthi, HR |
 | Device | VMWin11 |
-| Category | Printer |
+| Category | Printer (virtual) |
 | Priority | Medium |
 | Status | Resolved |
 
