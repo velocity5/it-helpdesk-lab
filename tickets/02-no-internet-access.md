@@ -16,7 +16,7 @@
 ## Questions I asked
 
 - When did it occur?
-- Was it only user's computer can't access to the internet or it affect to the whole department?
+- Was it only user's computer can't access to the internet or it affected to the whole department?
 - Ask for username and department of this user
 
 ## Diagnosis
@@ -24,7 +24,7 @@
 | Step | Command or tool | Result |
 |---|---|---|
 | 1 | Come down to the user's computer and ping to the Server's IP address | Ping OK |
-| 2 | Use commands ipconfig /all and nslookup to check what is wrong | The DNS Servers is pointing at the wrong address </p>(127.0.0.1 is the right DNS Servers address)|
+| 2 | Use commands ipconfig /all and nslookup to check what is wrong | The DNS Servers is pointing at the wrong address (10.0.2.7) </p>(127.0.0.1 is the right DNS Servers address)|
 
 ## Root cause
 
@@ -32,7 +32,7 @@ DNS server was setting wrong.
 
 ## Resolution
 
-Assign DNS automatically from DNS server
+Assign DNS Server automatically through DHCP
 
 ## Verification
 
@@ -40,9 +40,10 @@ The globe icon disappeared, user can access the internet
 
 ## Prevention
 
-[How to stop it happening again]
+Don't have one. This is just for the lab. 
 
 ## Screenshots
 
-![Error](../screenshots/00-error.png)
-![Fixed](../screenshots/00-fixed.png)
+![Error](../screenshots/02-error.png)
+![Diagnosis](../screenshots/02-diagnosis.png)
+![Fixed](../screenshots/02-fixed.png)
