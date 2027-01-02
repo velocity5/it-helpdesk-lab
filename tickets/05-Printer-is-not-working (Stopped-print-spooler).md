@@ -2,12 +2,12 @@
 
 | Field | Detail |
 |---|---|
-| Date | 2027-01-01 |
+| Date | 2027-01-02 |
 | User | vanhoangthi, HR |
 | Device | VMWin11 |
 | Category | Printer |
 | Priority | Medium |
-| Status | Open / Resolved |
+| Status | Resolved |
 
 ## Reported problem
 
@@ -24,7 +24,7 @@
 
 | Step | Command or tool | Result |
 |---|---|---|
-| 1 | | Spooler-Service was stopped | User are unable to print |
+| 1 | Spooler-Service was stopped | User are unable to print |
 
 ## Root cause
 
@@ -36,7 +36,7 @@ Vary
 
 ## Verification
 
-User can use the printer again
+User can use the printer normally
 
 ## Prevention
 
@@ -44,5 +44,5 @@ Unknown
 
 ## Screenshots
 
-![Error](../screenshots/00-error.png)
-![Fixed](../screenshots/00-fixed.png)
+![Error](../screenshots/05-error.png)
+![Fixed](../screenshots/05-fixed.png)
