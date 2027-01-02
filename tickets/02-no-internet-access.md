@@ -24,7 +24,7 @@
 | Step | Command or tool | Result |
 |---|---|---|
 | 1 | Come down to the user's computer and ping to the Server's IP address | Ping OK |
-| 2 | Use commands ipconfig /all and nslookup to check what is wrong | The DNS Servers is pointing at the wrong address (127.0.0.1 is the right DNS Servers address)|
+| 2 | Use commands ipconfig /all and nslookup to check what is wrong | The DNS Servers is pointing at the wrong address </p>(127.0.0.1 is the right DNS Servers address)|
 
 ## Root cause
 
